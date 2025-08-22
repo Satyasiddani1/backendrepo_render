@@ -1,0 +1,14 @@
+Dear Manager,
+
+I am writing to express my interest in the DevOps Engineer position at your organization. With over three years of hands-on experience in implementing and managing CI/CD pipelines, automating cloud infrastructure, and optimizing deployment workflows, I bring a results-driven and collaborative mindset to every project. My background in Azure DevOps, Infrastructure as Code (IaC), and container orchestration uniquely positions me to contribute effectively to modern DevOps initiatives.
+
+In my previous role, I have successfully designed and deployed end-to-end CI/CD pipelines using Azure DevOps, significantly reducing release cycles and enhancing deployment reliability. My experience spans across scripting with PowerShell and Bash, infrastructure provisioning with Terraform and ARM templates, and containerization using Docker and Kubernetes (AKS). I have also collaborated closely with cross-functional teams to ensure the alignment of security, development, and operations, ultimately improving system performance and uptime.
+
+My technical proficiency includes Microsoft Azure services (App Services, Functions, Key Vault, Virtual Machines), monitoring tools such as Azure Monitor and Log Analytics, and version control and automation platforms like GitHub Actions and Jenkins. I am continually focused on improving operational efficiency and have contributed to initiatives that cut deployment times by up to 50% while maintaining security and compliance standards.
+
+I hold a Master’s degree in Advanced Information Technology from Florida Atlantic University, along with a Bachelor’s degree in Computer Engineering. I am passionate about leveraging cloud-native solutions and DevOps best practices to drive innovation and deliver scalable, reliable systems.
+
+I would welcome the opportunity to further discuss how my skills and experiences align with your team’s goals. Thank you for considering my application. I look forward to the possibility of contributing to your organization's success.
+
+Sincerely,
+Satyanarayana S
